@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Medication Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hospital Medication Inventory</h1>
+    <p>Expiration Date Tracking System</p>
+</header>
+
+<section class="container">
+
+    <!-- Add Medication Section -->
+    <div class="card">
+        <h2>Add Medication</h2>
+        <form>
+            <label>Medication Name</label>
+            <input type="text" placeholder="e.g. Paracetamol">
+
+            <label>Batch Number</label>
+            <input type="text" placeholder="e.g. B12345">
+
+            <label>Quantity</label>
+            <input type="number" placeholder="e.g. 100">
+
+            <label>Expiration Date</label>
+            <input type="date">
+
+            <button type="submit">Add Medication</button>
+        </form>
+    </div>
+
+    <!-- Inventory Table -->
+    <div class="card">
+        <h2>Medication Inventory</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Medication</th>
+                    <th>Batch</th>
+                    <th>Quantity</th>
+                    <th>Expiration Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Amoxicillin</td>
+                    <td>A102</td>
+                    <td>50</td>
+                    <td>2026-01-10</td>
+                    <td class="valid">Valid</td>
+                </tr>
+                <tr>
+                    <td>Insulin</td>
+                    <td>I305</td>
+                    <td>20</td>
+                    <td>2025-02-15</td>
+                    <td class="warning">Expiring Soon</td>
+                </tr>
+                <tr>
+                    <td>Ibuprofen</td>
+                    <td>IB900</td>
+                    <td>0</td>
+                    <td>2024-11-01</td>
+                    <td class="expired">Expired</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Hospital Inventory Management System</p>
+</footer>
+
+</body>
+</html>
